@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vehicle Route Tracker</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="https://rawcdn.githack.com/bbecquet/Leaflet.RotatedMarker/master/leaflet.rotatedMarker.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div id="container">
+      <div id="info-card">
+        <h2>Vehicle Tracker</h2>
+        <p><strong>Status:</strong> <span id="status">Stopped</span></p>
+        <p><strong>Coordinates:</strong> <span id="coords">--</span></p>
+        <p><strong>Speed:</strong> <span id="speed">--</span></p>
+        <p><strong>Timestamp:</strong> <span id="timestamp">--</span></p>
+        <p><strong>Total Distance:</strong> <span id="distance">0.00 km</span></p>
+
+        <div class="controls">
+          <button id="play">▶ Play</button>
+          <button id="pause">⏸ Pause</button>
+          <button id="reset">🔄 Reset</button>
+        </div>
+
+        <div class="speed-controls">
+          <button id="slow">Slow</button>
+          <button id="normal" class="active">Normal</button>
+          <button id="fast">Fast</button>
+        </div>
+      </div>
+
+      <div id="map"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
